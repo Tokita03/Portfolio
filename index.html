@@ -3,109 +3,171 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GOMOSSA Evry Japhet - Développeur Web</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>GOMOSSA Evry Japhet – Développeur Web Fullstack</title>
+  <meta name="description" content="Portfolio de GOMOSSA Evry Japhet Menewei, développeur web fullstack : sites vitrines, applications web, refonte et maintenance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <!-- Hero Section -->
-  <section class="hero">
-    <h1>GOMOSSA Evry Japhet Menewei</h1>
-    <p>Développeur Web Fullstack</p>
-    <a href="#contact" class="button">Me contacter</a>
-  </section>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <div class="overlay"></div>
 
-  <!-- À propos -->
-  <section class="bg-dark">
-    <h2>À propos</h2>
-    <p>Passionné par le code et les jeux vidéos et le football, je conçois des expériences web modernes et performantes. Spécialisé notament en HTML , JavaScript et beaucoup d'autres langages, je développe des interfaces efficaces et immersives.</p>
-  </section>
+  <!-- Menu latéral (à droite) -->
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#accueil"><span class="avatar sm">EJ</span>Evry Japhet</a>
+    <nav aria-label="Sections du portfolio">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="side-foot" href="https://github.com/tonprofil" target="_blank" rel="noopener">Mon GitHub</a>
+  </aside>
 
-  <!-- Compétences -->
-  <section>
-    <h2>Compétences</h2>
-    <div class="skills">
-      <div>HTML / CSS / Tailwind</div>
-      <div>JavaScript / TypeScript</div>
-      <div>React / Next.js</div>
-      <div>Node.js / Express</div>
-      <div>Git / GitHub</div>
-      <div>MongoDB / MySQL</div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section class="bg-dark">
-    <h2>Services</h2>
-    <div class="services">
-      <div class="service-card">
-        <h3>Site vitrine</h3>
-        <p>Création de sites modernes, responsive et optimisés.</p>
+  <main>
+    <!-- Accueil -->
+    <section class="panel hero" id="accueil">
+      <!-- Pour mettre ta photo : remplace le div par <img class="avatar" src="ta-photo.jpg" alt="Portrait de Japhet"> -->
+      <div class="avatar" aria-hidden="true">EJ</div>
+      <h1>GOMOSSA Evry Japhet Menewei</h1>
+      <p class="role">Développeur Web Fullstack</p>
+      <p class="lead">Je crée des sites et des applications web modernes, rapides et agréables à utiliser. Choisis une section dans le menu à droite, ou va directement à l’essentiel.</p>
+      <div class="actions">
+        <a class="button" href="#portfolio">Voir mes projets</a>
+        <a class="button ghost" href="#contact">Me contacter</a>
       </div>
-      <div class="service-card">
-        <h3>App web</h3>
-        <p>Développement d'applications web fullstack personnalisées.</p>
-      </div>
-      <div class="service-card">
-        <h3>Refonte & maintenance</h3>
-        <p>Amélioration de sites existants et support technique.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Portfolio -->
-  <section>
-    <h2>Portfolio</h2>
-    <div class="carousel">
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x200" alt="Site météo">
-        <h3>Site météo</h3>
-        <p>Application météo développée en HTML, CSS et JavaScript.</p>
-        <iframe width="100%" height="200" src="https://tokita03.github.io/MeteoWebsite/" title="Aperçu Site Météo"></iframe>
-        <a href="https://github.com/Tokita03/MeteoweBsite" class="button" target="_blank">Voir sur GitHub</a>
-      </div>
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x200" alt="Chatbox PHP">
-        <h3>Chatbox</h3>
-        <p>Création d'une messagerie en temps réel avec HTML, CSS et PHP.</p>
-        <iframe width="100%" height="200" src="https://example.com/preview-chatbox" title="Aperçu Chatbox"></iframe>
-        <a href="https://github.com/tonprofil/chatbox-php" class="button" target="_blank">Voir sur GitHub</a>
-      </div>
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x200" alt="MMORPG C#">
-        <h3>MMORPG (prototype)</h3>
-        <p>Développement d'un jeu multijoueur en C#, non finalisé mais fonctionnel.</p>
-        <img src="https://via.placeholder.com/400x200" alt="GIF aperçu MMORPG">
-        <a href="https://github.com/tonprofil/mmorpg-csharp" class="button" target="_blank">Voir sur GitHub</a>
-      </div>
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x200" alt="Plateforme musicale">
-        <h3>Plateforme musicale (en cours)</h3>
-        <p>Projet en cours de développement pour écouter, uploader et organiser de la musique.</p>
-        <iframe width="100%" height="200" src="https://example.com/preview-musique" title="Aperçu plateforme musicale"></iframe>
-        <a href="https://github.com/tonprofil/plateforme-musicale" class="button" target="_blank">Voir sur GitHub</a>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top: 1rem;">
-      <a href="https://github.com/tonprofil" class="button" target="_blank">Voir tous les projets</a>
-    </div>
-  </section>
+    <!-- À propos -->
+    <section class="panel" id="apropos">
+      <h2>À propos</h2>
+      <p>Passionné par le code, les jeux vidéo et le football, je conçois des expériences web modernes et performantes.</p>
+      <p>Je suis à l’aise en HTML, en JavaScript et dans beaucoup d’autres langages, et j’aime construire des interfaces efficaces et immersives, de l’écran jusqu’au serveur.</p>
+      <h3>Ce qui me fait avancer</h3>
+      <ul class="chips">
+        <li>Le code</li>
+        <li>Les jeux vidéo</li>
+        <li>Le football</li>
+      </ul>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Tu as un projet ou une question ? Envoie-moi un message !</p>
-    <form action="mailto:tonadresse@mail.com" method="post" enctype="text/plain">
-      <label for="name">Nom</label>
-      <input type="text" id="name" name="name" required>
+    <!-- Compétences -->
+    <section class="panel" id="competences">
+      <h2>Compétences</h2>
+      <div class="grid three">
+        <div>
+          <h3>Front-end</h3>
+          <ul class="chips">
+            <li>HTML / CSS / Tailwind</li>
+            <li>JavaScript / TypeScript</li>
+            <li>React / Next.js</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Back-end et données</h3>
+          <ul class="chips">
+            <li>Node.js / Express</li>
+            <li>MongoDB / MySQL</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outils</h3>
+          <ul class="chips">
+            <li>Git / GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
+    <!-- Services -->
+    <section class="panel" id="services">
+      <h2>Services</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Site vitrine</h3>
+          <p>Création de sites modernes, responsive et optimisés.</p>
+        </article>
+        <article class="card">
+          <h3>App web</h3>
+          <p>Développement d’applications web fullstack personnalisées.</p>
+        </article>
+        <article class="card">
+          <h3>Refonte et maintenance</h3>
+          <p>Amélioration de sites existants et support technique.</p>
+        </article>
+      </div>
+    </section>
 
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
+    <!-- Portfolio -->
+    <section class="panel" id="portfolio">
+      <h2>Portfolio</h2>
+      <div class="grid two">
+        <article class="card project">
+          <div class="thumb"><iframe src="https://tokita03.github.io/MeteoWebsite/" title="Aperçu du site météo" loading="lazy" tabindex="-1"></iframe></div>
+          <h3>Site météo</h3>
+          <p>Application météo développée en HTML, CSS et JavaScript.</p>
+          <div class="card-actions">
+            <a class="button sm" href="https://tokita03.github.io/MeteoWebsite/" target="_blank" rel="noopener">Voir le site</a>
+            <a class="button sm ghost" href="https://github.com/Tokita03/MeteoweBsite" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
 
-      <button type="submit" class="button">Envoyer</button>
-    </form>
-  </section>
+        <article class="card project">
+          <!-- Remplace par une capture : <div class="thumb"><img src="chatbox.png" alt="Capture de la chatbox"></div> -->
+          <div class="thumb placeholder" aria-hidden="true">PHP</div>
+          <h3>Chatbox</h3>
+          <p>Création d’une messagerie en temps réel avec HTML, CSS et PHP.</p>
+          <div class="card-actions">
+            <a class="button sm ghost" href="https://github.com/tonprofil/chatbox-php" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="thumb placeholder" aria-hidden="true">C#</div>
+          <h3>MMORPG <span class="badge">Prototype</span></h3>
+          <p>Développement d’un jeu multijoueur en C#, non finalisé mais fonctionnel.</p>
+          <div class="card-actions">
+            <a class="button sm ghost" href="https://github.com/tonprofil/mmorpg-csharp" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="thumb placeholder" aria-hidden="true">♪</div>
+          <h3>Plateforme musicale <span class="badge">En cours</span></h3>
+          <p>Projet en cours de développement pour écouter, uploader et organiser de la musique.</p>
+          <div class="card-actions">
+            <a class="button sm ghost" href="https://github.com/tonprofil/plateforme-musicale" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+      </div>
+      <p class="more"><a class="button" href="https://github.com/tonprofil" target="_blank" rel="noopener">Voir tous les projets sur GitHub</a></p>
+    </section>
+
+    <!-- Contact -->
+    <section class="panel" id="contact">
+      <h2>Contact</h2>
+      <p>Tu as un projet ou une question ? Écris-moi, je réponds dès que possible.</p>
+      <form data-email="tonadresse@mail.com" action="mailto:tonadresse@mail.com" method="post" enctype="text/plain">
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="button">Envoyer le message</button>
+        <p class="hint">Le bouton ouvre ton application de messagerie avec le message déjà rédigé.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
