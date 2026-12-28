@@ -53,9 +53,6 @@
   window.addEventListener('hashchange', () => show(true));
   show(false);
 
-  // Une couleur par section, comme les bandes de W3Schools
-  panels.forEach((p, i) => { p.dataset.tone = i % 4; });
-
   // Formulaire : le visiteur choisit sa messagerie, le message y est prérempli
   const services = {
     gmail: { name: 'Gmail', url: (to, s, b) => `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${s}&body=${b}` },
@@ -73,10 +70,7 @@
     .join('');
   send.before(picker);
 
-  const help = document.createElement('p');
-  help.className = 'mail-help';
-  help.textContent = 'Rien ne s’ouvre ? Voici mon adresse : ' + form.dataset.email;
-  send.after(help);
+  form.querySelector('.hint').textContent = 'Rien ne s’ouvre ? Voici mon adresse : ' + form.dataset.email;
 
   const relabel = () => {
     const key = new FormData(form).get('service');
